@@ -1,0 +1,1 @@
+<!doctype html><html><head><meta charset="utf-8"><title><?=htmlspecialchars($title??"Каталог")?></title><link rel="stylesheet" href="/style.css"></head><body><header><a href="/" style="color:#fff">Магазин</a><nav><a href="/catalog" style="color:#fff">Каталог</a></nav></header><main class="wrap"><?=$content?></main></body></html>
